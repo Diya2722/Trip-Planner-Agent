@@ -1,0 +1,11 @@
+# Never commit these
+.env
+*.pyc
+__pycache__/
+trip-planner-env/
+venv/
+.streamlit/secrets.toml
+
+# Data files (optional - remove if you want to commit them)
+data/feedback.jsonl
+data/app_state.json
